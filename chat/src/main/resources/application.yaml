@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: chat
+chat:
+  api:
+    key: ${CHAT_API_KEY}
